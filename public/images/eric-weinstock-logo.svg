@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" role="img" aria-labelledby="logo-title logo-description">
+  <title id="logo-title">Eric Weinstock</title>
+  <desc id="logo-description">Eric Weinstock logo, featuring an EW monogram inside a clock dial.</desc>
+  <g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+    <circle cx="48" cy="48" r="38" stroke="#8C7441" stroke-width="1.5"/>
+    <circle cx="48" cy="48" r="32" stroke="#8C7441" stroke-opacity=".34" stroke-width="1"/>
+    <path d="M48 10v6M86 48h-6M48 86v-6M10 48h6" stroke="#C4AB73" stroke-width="1.5"/>
+    <path d="M24 31h18M24 31v34M24 48h15M24 65h18" stroke="#FFFFFF" stroke-width="2"/>
+    <path d="M45 31l6.5 34L59 44l7.5 21L73 31" stroke="#C4AB73" stroke-width="2"/>
+    <path d="M104 22v52" stroke="#8C7441" stroke-opacity=".55" stroke-width="1"/>
+  </g>
+  <text x="128" y="57" fill="#FFFFFF" font-family="Cormorant Garamond, Georgia, serif" font-size="30" font-weight="600" letter-spacing="2.4">ERIC WEINSTOCK</text>
+</svg>
