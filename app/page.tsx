@@ -7,7 +7,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { SectionHeading } from "@/components/SectionHeading";
 import { siteContent } from "@/content/site";
-
+import { TrailerSection } from "@/components/TrailerSection";
 export default function Home() {
   return (
     <>
@@ -15,7 +15,7 @@ export default function Home() {
       <Header />
 
       <main id="main-content">
-        <section className="hero" id="top" aria-labelledby="hero-title">
+        {/* <section className="hero" id="top" aria-labelledby="hero-title">
           <Image
             className="hero__image"
             src="/images/atmosphere-placeholder.png"
@@ -38,7 +38,7 @@ export default function Home() {
               <p className="hero__description">{siteContent.hero.description}</p>
               <div className="hero__actions">
                 <Button href="/book">Discover the work</Button>
-                <Button href="/about" variant="secondary">Meet the author</Button>
+                <Button href="/about" variant="secondary">About the Author</Button>
               </div>
             </div>
 
@@ -53,7 +53,7 @@ export default function Home() {
                 sizes="(max-width: 760px) 88vw, 44vw"
               />
               <div className="hero__book" aria-label="Featured Bending Time book cover">
-                <BookCover compact />
+                <BookCover  />
                 <p>Bending Time · Coming soon</p>
               </div>
               <p className="hero__name" aria-hidden="true">
@@ -64,7 +64,64 @@ export default function Home() {
 
             <p className="hero__art-note">Official author portrait · Bending Time</p>
           </div>
-        </section>
+        </section> */}
+        <section className="hero" id="top" aria-labelledby="hero-title">
+  <Image
+    className="hero__image"
+    src="/images/atmosphere-placeholder.png"
+    alt="Abstract black atmosphere crossed by a muted antique-gold light"
+    fill
+    priority
+    sizes="100vw"
+  />
+  <div className="hero__veil" aria-hidden="true" />
+  <div className="hero__grain" aria-hidden="true" />
+  <AmbientMotion />
+
+  <div className="hero__inner shell">
+    <div className="hero__copy" data-reveal="hero-copy">
+      <p className="eyebrow">{siteContent.book.label}</p>
+      <h1 id="hero-title">
+        <span>What lingers</span>
+        <em>after the last page.</em>
+      </h1>
+      <p className="hero__description">{siteContent.hero.description}</p>
+
+      <p className="hero__feature">
+        <span>New novel </span>
+        <strong>{siteContent.book.title}</strong>
+        <em>{siteContent.book.tagline}</em>
+      </p>
+
+      <div className="hero__actions">
+        <Button href="/book">Discover Bending Time</Button>
+        <Button href="/#trailer" variant="secondary">Watch the trailer</Button>
+      </div>
+    </div>
+
+    <div className="hero__stage" data-reveal="visual" data-delay="2">
+      <div className="hero__portrait-aura" aria-hidden="true" />
+
+      <div className="hero__time" aria-hidden="true">
+        <span className="hero__time-ring" />
+        <span className="hero__time-ticks" />
+        <span className="hero__time-hand" />
+        <span className="hero__time-hand hero__time-hand--slow" />
+      </div>
+
+      <div className="hero__cover">
+        <BookCover />
+      </div>
+
+      <p className="hero__book-caption">
+        {/* <span>{siteContent.book.status}</span> */}
+        <strong>{siteContent.book.title}</strong>
+      </p>
+    </div>
+
+    <p className="hero__art-note">{siteContent.book.title} · {siteContent.book.tagline}</p>
+  </div>
+</section>
 
         <section className="availability" aria-label="Publication availability">
           <div className="availability__inner shell" data-reveal="line">
@@ -161,6 +218,8 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        <TrailerSection />
 
         <section className="inside-section section" id="inside" aria-labelledby="inside-title">
           <Image

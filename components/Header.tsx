@@ -70,7 +70,7 @@ export function Header() {
           <NavLinks />
         </nav>
 
-        <Button className="site-header__cta" href="/book">Coming soon</Button>
+        {/* <Button className="site-header__cta" href="/book">Coming soon</Button> */}
 
         <details className="mobile-nav">
           <summary aria-label="Open navigation menu">
@@ -79,7 +79,7 @@ export function Header() {
           </summary>
           <nav className="mobile-nav__panel" aria-label="Mobile navigation">
             <NavLinks mobile />
-            <Button href="/book">Coming soon</Button>
+            {/* <Button href="/book">Coming soon</Button> */}
           </nav>
         </details>
       </div>

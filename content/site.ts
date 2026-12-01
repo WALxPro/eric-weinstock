@@ -18,7 +18,7 @@ export const siteContent = {
       "The literary home of Eric Weinstock, produced screenwriter, film producer, and author of the forthcoming novel Bending Time. Across genres, his work returns to compelling characters, high stakes, and consequence.",
   },
   book: {
-    label: "Coming soon · Featured novel",
+    label: "Featured novel",
     title: "Bending Time",
     tagline: "Some discoveries should never be made.",
     status: "Coming soon",
